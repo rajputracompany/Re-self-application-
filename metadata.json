@@ -1,0 +1,6 @@
+{
+  "name": "Re Self",
+  "description": "Minimal Nothing OS-inspired focus mode app blocker, digital usage dashboard, and offline Media3 music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

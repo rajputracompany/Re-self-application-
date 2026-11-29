@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Re Self</string>
+    <string name="accessibility_service_label">Re Self Focus Guard</string>
+    <string name="accessibility_service_description">Detects when a user-selected distracting app opens during Focus Mode so Re Self can display a calm reminder overlay.</string>
+    <string name="nav_home">HOME</string>
+    <string name="nav_focus">FOCUS</string>
+    <string name="nav_usage">USAGE</string>
+    <string name="nav_music">MUSIC</string>
+    <string name="stay_on_track">STAY ON TRACK</string>
+    <string name="go_back_home">GO BACK HOME</string>
+    <string name="focus_channel_name">Focus Guard</string>
+    <string name="focus_channel_desc">Keeps Focus Mode app monitoring active in the background.</string>
+</resources>
